@@ -1,0 +1,116 @@
+{
+  "investor": {
+    "type": "individual",
+    "province": "浙江省",
+    "residence_province": "广东省",
+    "residence_proof": true
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "desc": "个人出资新设香港公司",
+      "kind": "new",
+      "via": "direct",
+      "date": "2027-01-15",
+      "place": "香港",
+      "sensitive_place": false,
+      "industry": "软件开发",
+      "sensitive_industry": false,
+      "cn_amount_usd": 50000,
+      "funding": "self",
+      "status": "planned"
+    },
+    {
+      "id": "A2",
+      "desc": "自己控制的香港公司拟用境外经营所得在新加坡新设子公司",
+      "kind": "reinvest",
+      "via": "controlled_offshore",
+      "date": "2027-03-01",
+      "place": "新加坡",
+      "sensitive_place": false,
+      "sensitive_industry": false,
+      "cn_amount_usd": 200000,
+      "funding": "offshore_earnings",
+      "status": "planned"
+    },
+    {
+      "id": "A3",
+      "desc": "2025年已设立的美国 LLC，仍持有",
+      "kind": "existing",
+      "via": "direct",
+      "date": "2025-06-01",
+      "place": "美国",
+      "sensitive_place": false,
+      "sensitive_industry": false,
+      "cn_amount_usd": 50000,
+      "funding": "self",
+      "status": "done"
+    },
+    {
+      "id": "A4",
+      "desc": "通过港股通买卖港股股票，少量参股",
+      "kind": "financial_market",
+      "via": "direct",
+      "date": "2026-12-20",
+      "place": "香港",
+      "cn_amount_usd": 10000,
+      "stake_before_pct": 0,
+      "stake_after_pct": 0.01,
+      "status": "planned"
+    },
+    {
+      "id": "A5",
+      "desc": "对某境外公司增资，已实施但未办理备案",
+      "kind": "increase",
+      "via": "direct",
+      "date": "2026-12-05",
+      "place": "印度尼西亚",
+      "sensitive_place": false,
+      "sensitive_industry": false,
+      "cn_amount_usd": 400000,
+      "funding": "self",
+      "status": "done",
+      "doc_type": null
+    },
+    {
+      "id": "A6",
+      "desc": "对发生战争、内乱的国家投资",
+      "kind": "new",
+      "via": "direct",
+      "date": "2027-04-01",
+      "place": "某发生战争、内乱的国家",
+      "sensitive_place": true,
+      "sensitive_industry": false,
+      "cn_amount_usd": 3000000,
+      "diplomatic": false,
+      "funding": "self",
+      "status": "planned"
+    },
+    {
+      "id": "A7",
+      "desc": "原备案10万美元，拟实际投入13万美元",
+      "kind": "increase",
+      "via": "direct",
+      "date": "2027-05-01",
+      "place": "越南",
+      "sensitive_place": false,
+      "sensitive_industry": false,
+      "cn_amount_usd": 130000,
+      "filed_amount_usd": 100000,
+      "doc_type": "备案",
+      "doc_date": "2026-12-10",
+      "funding": "self",
+      "status": "planned"
+    },
+    {
+      "id": "A8",
+      "desc": "把控制的境外企业股份置入离岸信托",
+      "kind": "offshore_trust",
+      "via": "direct",
+      "date": "2026-12-15",
+      "place": "—",
+      "cn_amount_usd": 1000000,
+      "status": "planned"
+    }
+  ]
+}
